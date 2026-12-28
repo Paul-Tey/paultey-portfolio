@@ -28,7 +28,7 @@ The render command uses the development-only Playwright browser; it is not part 
 
 ## Reviewed assets
 
-- `public/favicon.svg` remains the live favicon and suits the existing cyan/violet identity.
+- `public/favicon.svg` is the PT monogram in the site's cyan. `public/apple-touch-icon.png` is the same mark at 180 × 180 pixels for phone home screens.
 - `public/paul-tey-resume.pdf` is verified separately by the resume workflow.
 - `public/404.html` is self-contained and has no local image dependency.
 - unused legacy hero and icon assets were removed rather than shipped or mistaken for live content.

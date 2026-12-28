@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 
 const requiredAssets = [
   "public/404.html",
+  "public/apple-touch-icon.png",
   "public/favicon.svg",
   "public/paul-tey-resume.pdf",
   "public/robots.txt",
